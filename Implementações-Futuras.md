@@ -12,5 +12,6 @@ Sua versão completa contará com mais implementações, sendo elas:
 * Chat para comunicação entre professor e aluno;
 * Integração com a cantina da faculdade;
 * Melhorias nos sistemas de segurança;
+* Pagina de configuração para professores; 
 * Adaptável para dispositivos móveis; **(Concluído)**
 * Recebimento de notificações dos professores por e-mail; **(Concluído)**
